@@ -82,9 +82,15 @@ export default {
     },
   },
   watch: {
+    open(value) {
+      document.documentElement.classList.toggle("nav-open", value);
+    },
     $route() {
       this.closeMenus();
     },
+  },
+  beforeUnmount() {
+    document.documentElement.classList.remove("nav-open");
   },
   methods: {
     closeMenus() {
