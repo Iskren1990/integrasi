@@ -1,0 +1,136 @@
+{
+  "about": {
+    "h1": "About",
+    "title": "About",
+    "description": "Who we are and how we work on management systems and certification.",
+    "blocks": [
+      { "type": "p", "text": "Integrasi is a consulting organisation focused on developing, implementing and preparing management systems for certification. We work with standards such as ISO 9001, ISO 14001, ISO 45001, ISO 22000, ISO 27001, HACCP and related schemes." },
+      { "type": "p", "text": "The team includes auditors and consultants with experience in manufacturing, construction, trade, ICT, transport, hospitality, energy and services. The approach is individual: scope, timelines and documentation follow the client’s real business model." },
+      { "type": "p", "text": "Consulting and certificate issuance are separate. The certificate is issued by an independent accredited body. We prepare the system, help choose a body and support the audit." },
+      { "type": "h2", "text": "What we offer" },
+      { "type": "ul", "items": [
+        "Development and implementation of management systems",
+        "Integrated systems (quality, environment, health and safety, information, food)",
+        "Internal audits and training of internal auditors",
+        "Support during certification to international standards"
+      ]}
+    ]
+  },
+  "certification": {
+    "h1": "Certification",
+    "title": "Certification",
+    "description": "What management-system certification is and how an ISO certificate is obtained.",
+    "blocks": [
+      { "type": "p", "text": "Certification is performed by conformity-assessment bodies — independent organisations accredited for specific standards and sectors. Integrasi prepares the client and works with those bodies; it does not issue the certificate itself." },
+      { "type": "h2", "text": "Certification / accreditation / transfer" },
+      { "type": "p", "text": "Accreditation shows which standards and scopes a body is competent for. Transfer is recognition of a valid certificate issued by another body, moved under the scheme rules." },
+      { "type": "h2", "text": "What is an ISO certificate?" },
+      { "type": "p", "text": "An official document from a certification body stating that the organisation has implemented and maintains a working management system against a given standard." },
+      { "type": "h2", "text": "How is it obtained?" },
+      { "type": "p", "text": "An application is filed, the body audits, and after a positive report a certificate is issued. Cost and volume depend on the standard, headcount, sites, shifts and activity. Timing is agreed with the client. Certificates are typically valid for three years with annual surveillance." },
+      { "type": "h2", "text": "Benefits" },
+      { "type": "ul", "items": [
+        "Greater trust in the organisation",
+        "Clearer internal order and traceability",
+        "Often required in tenders and public procurement"
+      ]}
+    ]
+  },
+  "procedure": {
+    "h1": "Certification procedure",
+    "title": "Certification procedure",
+    "description": "Stages from application to issue and maintenance of a certificate.",
+    "blocks": [
+      { "type": "p", "text": "Typical path: application and scope review; stage 1 audit (documentation readiness); stage 2 audit (system in use); certification decision; surveillance audits; recertification before the cycle ends." },
+      { "type": "p", "text": "We help with the document set, training, internal audits and closing findings so the external audit is predictable." }
+    ]
+  },
+  "whyUsCert": {
+    "h1": "Why us for certification",
+    "title": "Why us for certification",
+    "description": "Audit principles and how we approach certification.",
+    "blocks": [
+      { "type": "p", "text": "A competent audit team determines whether the system is assessed correctly. We work to the principles of ethical conduct, impartial reporting, due professional care, independence and evidence-based conclusions." },
+      { "type": "ul", "items": [
+        "Experienced consultants and auditors on the main ISO standards",
+        "Ability to compare timelines and terms across bodies",
+        "A flexible team matched to sector and standard"
+      ]}
+    ]
+  },
+  "consultation": {
+    "h1": "Consulting",
+    "title": "Consulting",
+    "description": "Developing and implementing management systems until they are ready for a certificate.",
+    "blocks": [
+      { "type": "p", "text": "The service covers a review of the current model, documentation, training, internal audits and support at the certification audit." },
+      { "type": "h2", "text": "Stages" },
+      { "type": "ol", "items": [
+        "Gap review and a schedule",
+        "Development of a manual, procedures, instructions and forms",
+        "Implementation, training and trial audits",
+        "Operation and internal audits",
+        "Certification by an independent body"
+      ]},
+      { "type": "p", "text": "Consultant and certification body cannot be the same organisation. Integrasi prepares the system; the certificate is issued by a third party." }
+    ]
+  },
+  "whatIsMs": {
+    "h1": "What is a management system",
+    "title": "What is a management system",
+    "description": "Manual, procedures, instructions, records, and what auditors check.",
+    "blocks": [
+      { "type": "p", "text": "A management system is a set of written rules for how activities are performed and controlled. It usually includes a manual, procedures (who does what), instructions (how it is done) and forms that become records when filled in." },
+      { "type": "p", "text": "Auditors check whether the documents cover the standard, whether records are kept, and whether people understand and follow the rules." }
+    ]
+  },
+  "managingSystems": {
+    "h1": "Managing systems",
+    "title": "Managing systems",
+    "description": "Maintaining a management system after implementation.",
+    "blocks": [
+      { "type": "p", "text": "After implementation the system must be maintained: management review, corrective action, document updates, training of new staff and regular internal audits. We offer ongoing support so the documentation does not stay on paper only." }
+    ]
+  },
+  "integration": {
+    "h1": "System integration",
+    "title": "System integration",
+    "description": "One system for several ISO standards instead of separate folders.",
+    "blocks": [
+      { "type": "p", "text": "When several standards are required (for example quality, environment and health and safety), an integrated system makes sense: shared processes, a shared manual, combined audits. That reduces duplication and is easier for management." }
+    ]
+  },
+  "internalAudit": {
+    "h1": "Internal audit",
+    "title": "Internal audit",
+    "description": "Planning and performing internal audits and training auditors.",
+    "blocks": [
+      { "type": "p", "text": "An internal audit checks whether the system is applied and effective before the external body arrives. We audit independently of the process or train your internal auditors to ISO 19011." }
+    ]
+  },
+  "rework": {
+    "h1": "System rework",
+    "title": "System rework",
+    "description": "Updating an outdated or formal management system.",
+    "blocks": [
+      { "type": "p", "text": "Existing documentation often does not match real work or a new version of the standard. We rework the structure, cut redundant procedures and bring the system in line with current requirements without losing practices that already work." }
+    ]
+  },
+  "whyConsulting": {
+    "h1": "Why use a consultant",
+    "title": "Why use a consultant",
+    "description": "When an external consultant makes sense for ISO implementation.",
+    "blocks": [
+      { "type": "p", "text": "An external consultant shortens time to audit, transfers practices from similar organisations and reduces the risk of paperwork-only documentation. It is useful when the team lacks capacity or experience with the standard." }
+    ]
+  },
+  "privacy": {
+    "h1": "Privacy",
+    "title": "Privacy",
+    "description": "How we process personal data sent through the site.",
+    "blocks": [
+      { "type": "p", "text": "The contact form collects name, email and message text so we can reply. Data is not sold to third parties. It is kept until correspondence is finished, unless the law requires longer." },
+      { "type": "p", "text": "For access, correction or deletion, write to the email listed on the site. This is a placeholder policy and will be completed before launch." }
+    ]
+  }
+}

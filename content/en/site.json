@@ -1,0 +1,112 @@
+{
+  "tagline": "Security and quality for your future",
+  "defaultTitle": "Certification of management systems to international standards",
+  "defaultDescription": "Consulting and support for implementing and certifying management systems to international standards.",
+  "addressLines": [
+    "Mladost 3 / 323",
+    "1712 Sofia, Bulgaria"
+  ],
+  "copyright": "Integrasi© | 2026 All rights reserved",
+  "ui": {
+    "skipToContent": "Skip to content",
+    "toggleNav": "Toggle navigation",
+    "mainMenu": "Main menu",
+    "homeCrumb": "Home",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page does not exist.",
+    "backHome": "Back to home",
+    "emptyCategory": "There are no contractors in this category yet. Names will appear here once Integrasi fills the catalogue.",
+    "backToContractors": "Back to contractors",
+    "categories": "Categories",
+    "address": "Address",
+    "contacts": "Contacts",
+    "followUs": "Follow us",
+    "phone": "Tel.:",
+    "email": "Email:",
+    "web": "Website:",
+    "language": "Language",
+    "breadcrumb": "Breadcrumb",
+    "callUs": "Call us"
+  },
+  "nav": [
+    { "label": "Home", "page": "home" },
+    { "label": "About", "page": "about" },
+    {
+      "label": "Certification",
+      "page": "certification",
+      "children": [
+        { "label": "Certification procedure", "page": "procedure" },
+        { "label": "Why us?", "page": "whyUsCert" }
+      ]
+    },
+    {
+      "label": "Consulting",
+      "page": "consultation",
+      "children": [
+        { "label": "What is a management system", "page": "whatIsMs" },
+        { "label": "Managing systems", "page": "managingSystems" },
+        { "label": "System integration", "page": "integration" },
+        { "label": "Internal audit", "page": "internalAudit" },
+        { "label": "System rework", "page": "rework" },
+        { "label": "Why use a consultant", "page": "whyConsulting" }
+      ]
+    },
+    { "label": "Standards", "page": "standards" },
+    { "label": "Contractors", "page": "contractors" },
+    { "label": "Contact", "page": "contact" }
+  ],
+  "footerLinks": [
+    { "label": "About", "page": "about" },
+    { "label": "Contact us", "page": "contact" },
+    { "label": "Privacy", "page": "privacy" },
+    { "label": "News", "page": "news" }
+  ],
+  "home": {
+    "title": "Certification of management systems to international standards",
+    "description": "Consulting and support for implementing and certifying management systems.",
+    "quoteButton": "Quote",
+    "aboutTitle": "What is Integrasi?",
+    "aboutText": "Integrasi is a team of specialists in consulting, implementing and administering management systems to international standards. This is placeholder copy and will be replaced during rebranding."
+  },
+  "contact": {
+    "h1": "Contact",
+    "title": "Contact",
+    "description": "Get in touch with Integrasi — phone, email and a message form.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send",
+      "success": "Your message has been sent.",
+      "error": "Could not send. Please try again."
+    },
+    "phonesLabel": "Phones:",
+    "emailLabel": "Email:"
+  },
+  "contractorIntro": {
+    "h1": "Contractors",
+    "title": "Contractors",
+    "description": "A catalogue of trusted partners by industry.",
+    "lead": "Integrasi lists established companies from different sectors. This catalogue is a placeholder — names will be replaced.",
+    "points": [
+      "Reliable delivery of services",
+      "Proven experience",
+      "Competitive pricing",
+      "Flexible contracting",
+      "An individual approach"
+    ],
+    "closing": "The aim is a community of trusted contractors that clients can find by category."
+  },
+  "contractorCategories": [
+    { "slug": "hoteli-i-restoranti", "label": "Hotels and restaurants" },
+    { "slug": "prerabotvashta-promishlenost", "label": "Manufacturing" },
+    { "slug": "stroitelstvo-i-remontni-deynosti", "label": "Construction and repairs" },
+    { "slug": "el-uslugi-remont-i-obzavezhdane", "label": "Electrical, repair and furnishing" },
+    { "slug": "targovia-na-edno-i-drebno", "label": "Wholesale and retail" },
+    { "slug": "avtomobilni-uslugi-i-transport", "label": "Automotive services and transport" },
+    { "slug": "informacionni-tehnologii", "label": "Information technology" },
+    { "slug": "izdatelska-i-pechatna-deynost", "label": "Publishing and printing" },
+    { "slug": "hranitelna-promishlenost", "label": "Food industry" },
+    { "slug": "drugi-deynosti", "label": "Other activities" }
+  ]
+}

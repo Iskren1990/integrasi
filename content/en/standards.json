@@ -1,0 +1,95 @@
+{
+  "h1": "Standards",
+  "title": "Standards",
+  "description": "An overview of international management-system standards.",
+  "intro": [
+    { "type": "h2", "text": "What is ISO?" },
+    { "type": "p", "text": "ISO (International Organization for Standardization) develops voluntary international standards. They support trade, describe good practice and give a common language for quality, environment, security, health and safety and other fields." }
+  ],
+  "items": [
+    {
+      "id": "iso-9001",
+      "title": "ISO 9001",
+      "subtitle": "Quality management systems",
+      "text": "The most widely used management-system standard. It requires the organisation to deliver a product or service that meets the customer and applicable requirements, and to improve processes. It applies to any size and sector. Principles: customer focus, leadership, engagement of people, process approach, improvement, evidence-based decisions, relationship management."
+    },
+    {
+      "id": "iso-14001",
+      "title": "ISO 14001",
+      "subtitle": "Environmental management",
+      "text": "Sets requirements for an environmental management system: aspects, impacts, legal compliance, objectives and improvement. It does not fix emission limits — the organisation defines its own measurable indicators."
+    },
+    {
+      "id": "iso-45001",
+      "title": "ISO 45001",
+      "subtitle": "Occupational health and safety",
+      "text": "An international standard for an OH&S management system. The aim is to prevent injury and ill health, manage risks and involve workers. It succeeds OHSAS 18001 in a harmonised ISO structure."
+    },
+    {
+      "id": "ohsas-18001",
+      "title": "OHSAS 18001",
+      "subtitle": "Former health and safety scheme",
+      "text": "A British specification used widely before ISO 45001. Organisations with OHSAS typically move to ISO 45001 at the next cycle."
+    },
+    {
+      "id": "iso-22000",
+      "title": "ISO 22000",
+      "subtitle": "Food safety",
+      "text": "A food-safety management system along the whole chain. It combines management requirements with HACCP principles. Suitable for producers, logistics, retail and catering."
+    },
+    {
+      "id": "fssc-22000",
+      "title": "FSSC 22000",
+      "subtitle": "Scheme for food manufacturers",
+      "text": "A certification scheme on ISO 22000 plus prerequisite programmes for food manufacturing. Recognised by GFSI and often required by large retailers."
+    },
+    {
+      "id": "iso-50001",
+      "title": "ISO 50001",
+      "subtitle": "Energy management",
+      "text": "A framework to improve energy performance, use and consumption. It includes an energy review, indicators, measurement and the PDCA cycle."
+    },
+    {
+      "id": "iso-27001",
+      "title": "ISO 27001",
+      "subtitle": "Information security",
+      "text": "Requirements for an information security management system (ISMS): confidentiality, integrity, availability, risk assessment and a set of controls. Applicable to any type of organisation."
+    },
+    {
+      "id": "iso-20000",
+      "title": "ISO/IEC 20000-1",
+      "subtitle": "IT service management",
+      "text": "A standard for a service management system. It covers planning, delivery and improvement of IT services against agreed levels (SLA)."
+    },
+    {
+      "id": "iso-18788",
+      "title": "ISO 18788",
+      "subtitle": "Private security operations",
+      "text": "A management system for private security operations, including human rights, proportionate use of force and transparency toward stakeholders."
+    },
+    {
+      "id": "iso-13009",
+      "title": "ISO 13009",
+      "subtitle": "Beach management",
+      "text": "Requirements and recommendations for beach operators and users: safety, information, access, cleanliness and sustainable management."
+    },
+    {
+      "id": "iso-19011",
+      "title": "ISO 19011",
+      "subtitle": "Guidelines for auditing management systems",
+      "text": "Guidance for audit programmes, internal and external audits and auditor competence. It is a method, not a certification standard."
+    },
+    {
+      "id": "iso-17020",
+      "title": "ISO/IEC 17020",
+      "subtitle": "Inspection bodies",
+      "text": "Requirements for competence, impartiality and consistency of inspection bodies of types A, B and C."
+    },
+    {
+      "id": "haccp",
+      "title": "HACCP",
+      "subtitle": "Hazard analysis and critical control points",
+      "text": "A systematic approach to food safety. Often implemented on its own or as part of ISO 22000 / FSSC 22000."
+    }
+  ]
+}

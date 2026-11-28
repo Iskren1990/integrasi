@@ -1,0 +1,14 @@
+{
+  "h1": "News",
+  "title": "News",
+  "description": "News and announcements from Integrasi.",
+  "items": [
+    {
+      "slug": "start-na-novia-sait",
+      "title": "New website launch",
+      "date": "2026-11-28",
+      "excerpt": "We are publishing the baseline version of the site. Content and visual identity will be replaced with Integrasi materials.",
+      "body": "This is a placeholder for the news stream. Real announcements — training, standard updates, campaigns — will go here without changing the template."
+    }
+  ]
+}

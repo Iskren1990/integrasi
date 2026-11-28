@@ -1,0 +1,24 @@
+{
+  "companyName": "Integrasi",
+  "legalName": "Integrasi",
+  "phones": ["+359 000 000 000", "+359 000 000 001"],
+  "email": "office@example.com",
+  "web": "www.example.com",
+  "facebookUrl": "#",
+  "ogImage": "/og-image.svg",
+  "updatedAt": "2026-11-28",
+  "address": {
+    "street": "ж.к. Младост 3 / 323",
+    "postalCode": "1712",
+    "locality": "София",
+    "region": "София-град",
+    "country": "BG"
+  },
+  "assets": {
+    "logo": "/integrasi-mark.svg",
+    "hero": "/IMSC.png",
+    "facebook": "/local-brand/facebook.png",
+    "phone": "/local-brand/phone.png",
+    "email": "/local-brand/email.png"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "home": { "bg": "/", "en": "/en" },
+  "about": { "bg": "/za-nas", "en": "/en/about" },
+  "certification": { "bg": "/sertifikacia", "en": "/en/certification" },
+  "procedure": { "bg": "/procedura-na-sertificirane", "en": "/en/certification-procedure" },
+  "whyUsCert": { "bg": "/zashto-nie-sertifikacia", "en": "/en/why-us-certification" },
+  "consultation": { "bg": "/konsultacia", "en": "/en/consultation" },
+  "whatIsMs": { "bg": "/kakvo-e-sistema-za-upravlenie", "en": "/en/what-is-a-management-system" },
+  "managingSystems": { "bg": "/upravlenie-na-sistemi", "en": "/en/managing-systems" },
+  "integration": { "bg": "/integracia-na-sistemi", "en": "/en/system-integration" },
+  "internalAudit": { "bg": "/vatreshen-odit", "en": "/en/internal-audit" },
+  "rework": { "bg": "/prerabotka-na-sistemi", "en": "/en/system-rework" },
+  "whyConsulting": { "bg": "/zashto-ni-e-konsultantska-usluga", "en": "/en/why-consulting" },
+  "standards": { "bg": "/standarti", "en": "/en/standards" },
+  "contractors": { "bg": "/kontragenti", "en": "/en/contractors" },
+  "contractor-category": { "bg": "/kontragenti/:slug", "en": "/en/contractors/:slug" },
+  "contact": { "bg": "/contact-us", "en": "/en/contact" },
+  "privacy": { "bg": "/privacy-policy", "en": "/en/privacy-policy" },
+  "news": { "bg": "/novini", "en": "/en/news" }
+}

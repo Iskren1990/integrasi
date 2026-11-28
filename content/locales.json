@@ -1,0 +1,7 @@
+{
+  "defaultLocale": "bg",
+  "locales": [
+    { "code": "bg", "short": "BG", "name": "Български", "html": "bg", "og": "bg_BG" },
+    { "code": "en", "short": "EN", "name": "English", "html": "en", "og": "en_GB" }
+  ]
+}
