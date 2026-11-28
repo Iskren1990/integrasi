@@ -61,8 +61,29 @@
               {{ site.email }}
             </p>
           </div>
+          <div class="icon-block">
+            <p><strong>{{ site.contact.addressLabel }}</strong></p>
+            <p v-for="line in site.addressLines" :key="line">{{ line }}</p>
+          </div>
         </aside>
       </div>
+      <section v-if="mapsEmbedSrc" class="contact-map" :aria-label="site.contact.mapHeading">
+        <h2>{{ site.contact.mapHeading }}</h2>
+        <iframe
+          :src="mapsEmbedSrc"
+          :title="site.contact.mapTitle"
+          width="780"
+          height="380"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        />
+        <p class="contact-map-caption">
+          <a :href="mapsSearchUrl" rel="noopener noreferrer" target="_blank">{{
+            site.contact.openMaps
+          }}</a>
+        </p>
+      </section>
     </div>
   </article>
 </template>

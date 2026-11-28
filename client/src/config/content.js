@@ -93,6 +93,38 @@ export function seoTitle(pageTitle, locale) {
   return `${pageTitle} - ${site.companyName}`;
 }
 
+export function mapsQuery(locale) {
+  const { site } = bundleFor(locale);
+  return (site.address && site.address.mapsQuery) || "";
+}
+
+export function buildMapsEmbedSrc(locale) {
+  const query = mapsQuery(locale);
+  if (!query) return "";
+  const hl = locale === "en" ? "en" : "bg";
+  return `https://maps.google.com/maps?q=${encodeURIComponent(query)}&hl=${hl}&z=17&ie=UTF8&output=embed`;
+}
+
+export function buildMapsSearchUrl(locale) {
+  const query = mapsQuery(locale);
+  if (!query) return "";
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
+export function postalAddressFor(locale) {
+  const { site } = bundleFor(locale);
+  const address = site.address || {};
+  const english = locale === "en";
+  return {
+    "@type": "PostalAddress",
+    streetAddress: english ? address.streetEn || address.street : address.street,
+    postalCode: address.postalCode,
+    addressLocality: english ? address.localityEn || address.locality : address.locality,
+    addressRegion: english ? address.regionEn || address.region : address.region,
+    addressCountry: address.country || "BG",
+  };
+}
+
 export const i18nMixin = {
   computed: {
     locale() {
@@ -118,6 +150,12 @@ export const i18nMixin = {
     },
     locales() {
       return localeList;
+    },
+    mapsEmbedSrc() {
+      return buildMapsEmbedSrc(this.locale);
+    },
+    mapsSearchUrl() {
+      return buildMapsSearchUrl(this.locale);
     },
   },
   methods: {

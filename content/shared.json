@@ -8,11 +8,15 @@
   "ogImage": "/og-image.svg",
   "updatedAt": "2026-11-28",
   "address": {
-    "street": "ж.к. Младост 3 / 323",
-    "postalCode": "1712",
+    "street": "ж.к. Дружба 1, бл. 105",
+    "streetEn": "zh.k. Druzhba 1, bl. 105",
+    "postalCode": "1592",
     "locality": "София",
+    "localityEn": "Sofia",
     "region": "София-град",
-    "country": "BG"
+    "regionEn": "Sofia-city",
+    "country": "BG",
+    "mapsQuery": "ж.к. Дружба 1 бл. 105, 1592 София, България"
   },
   "assets": {
     "logo": "/integrasi-mark.svg",

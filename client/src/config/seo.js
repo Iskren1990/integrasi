@@ -5,6 +5,8 @@ import {
   localeMeta,
   localizedPath,
   seoTitle,
+  postalAddressFor,
+  buildMapsSearchUrl,
 } from "./content";
 
 function escapeAttr(value) {
@@ -119,12 +121,14 @@ export function resolveSeo(route, siteUrl) {
       crumbs,
       notFound,
       locale,
+      pageKey,
       site,
     }),
   };
 }
 
-function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, locale, site }) {
+function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, locale, pageKey, site }) {
+  const mapsUrl = buildMapsSearchUrl(locale);
   const organization = {
     "@type": "ProfessionalService",
     "@id": `${origin}/#organization`,
@@ -134,16 +138,8 @@ function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, 
     email: site.email,
     telephone: site.phones && site.phones[0],
     image: `${origin}${site.seo.ogImage}`,
-    address: site.address
-      ? {
-          "@type": "PostalAddress",
-          streetAddress: site.address.street,
-          postalCode: site.address.postalCode,
-          addressLocality: site.address.locality,
-          addressRegion: site.address.region,
-          addressCountry: site.address.country,
-        }
-      : undefined,
+    address: site.address ? postalAddressFor(locale) : undefined,
+    hasMap: mapsUrl || undefined,
     areaServed: "BG",
     sameAs: site.facebookUrl && site.facebookUrl !== "#" ? [site.facebookUrl] : undefined,
   };
@@ -158,7 +154,7 @@ function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, 
   };
 
   const webpage = {
-    "@type": "WebPage",
+    "@type": pageKey === "contact" ? "ContactPage" : "WebPage",
     "@id": `${canonical}#webpage`,
     url: canonical,
     name: title,
@@ -166,6 +162,7 @@ function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, 
     inLanguage: locale,
     isPartOf: { "@id": `${origin}/#website` },
     about: { "@id": `${origin}/#organization` },
+    mainEntity: pageKey === "contact" ? { "@id": `${origin}/#organization` } : undefined,
   };
 
   const graph = [organization, website, webpage];

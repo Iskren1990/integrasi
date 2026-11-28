@@ -3,8 +3,8 @@
   "defaultTitle": "Certification of management systems to international standards",
   "defaultDescription": "Consulting and support for implementing and certifying management systems to international standards.",
   "addressLines": [
-    "Mladost 3 / 323",
-    "1712 Sofia, Bulgaria"
+    "zh.k. Druzhba 1, bl. 105",
+    "1592 Sofia, Bulgaria"
   ],
   "copyright": "Integrasi© | 2026 All rights reserved",
   "ui": {
@@ -67,7 +67,11 @@
   "contact": {
     "h1": "Contact",
     "title": "Contact",
-    "description": "Get in touch with Integrasi — phone, email and a message form.",
+    "description": "Get in touch with Integrasi — zh.k. Druzhba 1, bl. 105, 1592 Sofia. Phone, email and a message form.",
+    "addressLabel": "Address:",
+    "mapHeading": "Find us on the map",
+    "mapTitle": "Map: zh.k. Druzhba 1, bl. 105, 1592 Sofia",
+    "openMaps": "Open in Google Maps",
     "form": {
       "name": "Name",
       "email": "Email",
