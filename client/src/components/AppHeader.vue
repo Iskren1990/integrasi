@@ -4,7 +4,7 @@
     <div class="header-inner">
       <router-link :to="localePath('home')" class="logo-link" :aria-label="site.companyName">
         <span class="logo-word" aria-hidden="true">
-          <span>I</span><img src="/integrasi-mark.svg?v=spinz" alt="" class="logo-n" /><span>TEGRASI</span>
+          <span>I</span><img src="/integrasi-mark-sm.svg?v=sm" alt="" class="logo-n" width="57" height="54" /><span>TEGRASI</span>
         </span>
       </router-link>
       <button
@@ -97,7 +97,6 @@ export default {
     },
     isItemActive(item) {
       if (item.page === this.pageKey) return true;
-      if (item.page === "contractors" && this.pageKey === "contractor-category") return true;
       return (item.children || []).some((child) => child.page === this.pageKey);
     },
   },

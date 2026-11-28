@@ -14,8 +14,6 @@ import routeTable from "@content/routes.json";
 import HomeView from "../views/HomeView.vue";
 import ContentView from "../views/ContentView.vue";
 import StandardsView from "../views/StandardsView.vue";
-import ContractorsView from "../views/ContractorsView.vue";
-import ContractorCategoryView from "../views/ContractorCategoryView.vue";
 import ContactView from "../views/ContactView.vue";
 import NewsView from "../views/NewsView.vue";
 import NotFoundView from "../views/NotFoundView.vue";
@@ -35,8 +33,6 @@ const viewByKey = {
   whyConsulting: ContentView,
   privacy: ContentView,
   standards: StandardsView,
-  contractors: ContractorsView,
-  "contractor-category": ContractorCategoryView,
   contact: ContactView,
   news: NewsView,
 };
@@ -66,9 +62,6 @@ function metaFor(locale, pageKey) {
   } else if (pageKey === "standards") {
     title = standards.title;
     description = standards.description;
-  } else if (pageKey === "contractors" || pageKey === "contractor-category") {
-    title = site.contractorIntro.title;
-    description = site.contractorIntro.description;
   } else if (pageKey === "contact") {
     title = site.contact.title;
     description = site.contact.description;

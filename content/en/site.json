@@ -15,9 +15,6 @@
     "notFoundTitle": "Page not found",
     "notFoundBody": "This page does not exist.",
     "backHome": "Back to home",
-    "emptyCategory": "There are no contractors in this category yet. Names will appear here once Integrasi fills the catalogue.",
-    "backToContractors": "Back to contractors",
-    "categories": "Categories",
     "address": "Address",
     "contacts": "Contacts",
     "followUs": "Follow us",
@@ -52,7 +49,6 @@
       ]
     },
     { "label": "Standards", "page": "standards" },
-    { "label": "Contractors", "page": "contractors" },
     { "label": "Contact", "page": "contact" }
   ],
   "footerLinks": [
@@ -82,31 +78,5 @@
     },
     "phonesLabel": "Phones:",
     "emailLabel": "Email:"
-  },
-  "contractorIntro": {
-    "h1": "Contractors",
-    "title": "Contractors",
-    "description": "A catalogue of trusted partners by industry.",
-    "lead": "Integrasi lists established companies from different sectors. This catalogue is a placeholder — names will be replaced.",
-    "points": [
-      "Reliable delivery of services",
-      "Proven experience",
-      "Competitive pricing",
-      "Flexible contracting",
-      "An individual approach"
-    ],
-    "closing": "The aim is a community of trusted contractors that clients can find by category."
-  },
-  "contractorCategories": [
-    { "slug": "hoteli-i-restoranti", "label": "Hotels and restaurants" },
-    { "slug": "prerabotvashta-promishlenost", "label": "Manufacturing" },
-    { "slug": "stroitelstvo-i-remontni-deynosti", "label": "Construction and repairs" },
-    { "slug": "el-uslugi-remont-i-obzavezhdane", "label": "Electrical, repair and furnishing" },
-    { "slug": "targovia-na-edno-i-drebno", "label": "Wholesale and retail" },
-    { "slug": "avtomobilni-uslugi-i-transport", "label": "Automotive services and transport" },
-    { "slug": "informacionni-tehnologii", "label": "Information technology" },
-    { "slug": "izdatelska-i-pechatna-deynost", "label": "Publishing and printing" },
-    { "slug": "hranitelna-promishlenost", "label": "Food industry" },
-    { "slug": "drugi-deynosti", "label": "Other activities" }
-  ]
+  }
 }

@@ -2,126 +2,126 @@
   font-family: Poppins;
   font-style: normal;
   font-weight: 100;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Thin"), url("/fonts/poppins/Poppins-Thin.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 100;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Thin Italic"), url("/fonts/poppins/Poppins-ThinItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 200;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins ExtraLight"), url("/fonts/poppins/Poppins-ExtraLight.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 200;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins ExtraLight Italic"), url("/fonts/poppins/Poppins-ExtraLightItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Light"), url("/fonts/poppins/Poppins-Light.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Light Italic"), url("/fonts/poppins/Poppins-LightItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Regular"), local("Poppins"), url("/fonts/poppins/Poppins-Regular.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Italic"), url("/fonts/poppins/Poppins-Italic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 500;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Medium"), url("/fonts/poppins/Poppins-Medium.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 500;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Medium Italic"), url("/fonts/poppins/Poppins-MediumItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins SemiBold"), url("/fonts/poppins/Poppins-SemiBold.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins SemiBold Italic"), url("/fonts/poppins/Poppins-SemiBoldItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Bold"), url("/fonts/poppins/Poppins-Bold.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Bold Italic"), url("/fonts/poppins/Poppins-BoldItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 800;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins ExtraBold"), url("/fonts/poppins/Poppins-ExtraBold.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 800;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins ExtraBold Italic"), url("/fonts/poppins/Poppins-ExtraBoldItalic.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: normal;
   font-weight: 900;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Black"), url("/fonts/poppins/Poppins-Black.ttf") format("truetype");
 }
 @font-face {
   font-family: Poppins;
   font-style: italic;
   font-weight: 900;
-  font-display: swap;
+  font-display: optional;
   src: local("Poppins Black Italic"), url("/fonts/poppins/Poppins-BlackItalic.ttf") format("truetype");
 }
 
@@ -511,6 +511,24 @@ main {
   padding: 28px 20px 48px;
 }
 
+.hero-actions .cta {
+  background: transparent;
+  color: var(--nav-current) !important;
+  border: 2px solid var(--nav-current);
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 20px;
+  padding: 8px 20px;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-actions .cta:hover,
+.hero-actions .cta:focus-visible {
+  background: var(--nav-current);
+  color: #fff !important;
+  border-color: var(--nav-current);
+}
+
 .about-band {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -675,19 +693,6 @@ main {
 .form-status {
   margin-top: 12px;
   font-size: 14px;
-}
-
-.category-list {
-  list-style: none;
-  padding: 0;
-}
-
-.category-list a {
-  color: var(--cta);
-}
-
-.category-list a:hover {
-  text-decoration: underline;
 }
 
 .site-footer {

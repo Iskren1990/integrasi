@@ -18,11 +18,6 @@ function originFrom(siteUrl) {
   return String(siteUrl || "").replace(/\/$/, "");
 }
 
-function categoryBySlug(locale, slug) {
-  const site = bundleFor(locale).site;
-  return (site.contractorCategories || []).find((item) => item.slug === slug) || null;
-}
-
 export function breadcrumbsFor(path, locale) {
   const { site } = bundleFor(locale);
   const homePath = localizedPath("home", locale);
@@ -51,22 +46,12 @@ export function breadcrumbsFor(path, locale) {
     ["news", site.footerLinks.find((l) => l.page === "news")?.label],
     ["contact", site.contact.h1],
     ["standards", site.nav.find((n) => n.page === "standards")?.label],
-    ["contractors", site.contractorIntro.h1],
   ];
   for (const [key, label] of extras) {
     if (clean === localizedPath(key, locale) && label) {
       crumbs.push({ name: label, path: clean });
       return crumbs;
     }
-  }
-
-  const catPrefix = localizedPath("contractors", locale) + "/";
-  if (clean.startsWith(catPrefix)) {
-    const slug = clean.slice(catPrefix.length);
-    const category = categoryBySlug(locale, slug);
-    crumbs.push({ name: site.contractorIntro.h1, path: localizedPath("contractors", locale) });
-    crumbs.push({ name: category ? category.label : slug, path: clean });
-    return crumbs;
   }
 
   return crumbs;
@@ -87,11 +72,8 @@ export function resolveSeo(route, siteUrl) {
   const loc = localeMeta(locale);
   const origin = originFrom(siteUrl);
   const path = route.path === "/" ? "/" : route.path.replace(/\/+$/, "") || "/";
-  const params = route.params && route.params.slug ? { slug: route.params.slug } : {};
-  const category =
-    pageKey === "contractor-category" ? categoryBySlug(locale, route.params.slug) : null;
-  const missingCategory = pageKey === "contractor-category" && !category;
-  const notFound = (route.meta && route.meta.pageKey === "not-found") || missingCategory;
+  const params = {};
+  const notFound = route.meta && route.meta.pageKey === "not-found";
   const crumbs = notFound
     ? [
         { name: site.ui.homeCrumb, path: localizedPath("home", locale) },
@@ -102,13 +84,7 @@ export function resolveSeo(route, siteUrl) {
   let title = route.meta.title || seoTitle(null, locale);
   let description = route.meta.description || site.defaultDescription;
 
-  if (category) {
-    title = seoTitle(category.label, locale);
-    description =
-      locale === "en"
-        ? `${category.label} — trusted contractors in the Integrasi catalogue.`
-        : `${category.label} — доверени контрагенти от каталога на ${site.companyName}.`;
-  } else if (notFound) {
+  if (notFound) {
     title = seoTitle(site.ui.notFoundTitle, locale);
     description = site.ui.notFoundBody;
   }
@@ -129,6 +105,7 @@ export function resolveSeo(route, siteUrl) {
     description,
     canonical,
     image,
+    preloadImage: pageKey === "home" ? site.assets.hero : "",
     locale: loc.og,
     lang: loc.html,
     crumbs,
@@ -209,6 +186,11 @@ function buildJsonLd({ origin, canonical, title, description, crumbs, notFound, 
     "@context": "https://schema.org",
     "@graph": graph.filter(Boolean),
   };
+}
+
+export function buildPreload(seo) {
+  if (!seo.preloadImage) return "";
+  return `<link rel="preload" as="image" href="${escapeAttr(seo.preloadImage)}" fetchpriority="high" data-lcp />`;
 }
 
 export function buildHead(seo) {
@@ -300,6 +282,21 @@ export function applySeoToDocument(seo) {
     document.head.appendChild(canonical);
   }
   canonical.setAttribute("href", seo.canonical);
+
+  let lcp = document.head.querySelector('link[rel="preload"][data-lcp]');
+  if (seo.preloadImage) {
+    if (!lcp) {
+      lcp = document.createElement("link");
+      lcp.rel = "preload";
+      lcp.as = "image";
+      lcp.setAttribute("fetchpriority", "high");
+      lcp.setAttribute("data-lcp", "");
+      document.head.insertBefore(lcp, document.head.firstChild);
+    }
+    lcp.href = seo.preloadImage;
+  } else if (lcp) {
+    lcp.remove();
+  }
 
   let jsonLd = document.getElementById("seo-jsonld");
   if (!jsonLd) {

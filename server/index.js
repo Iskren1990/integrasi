@@ -6,6 +6,7 @@ const express = require("express");
 
 const config = require("./config/variables");
 const { globalErrorHandler } = require("./utils");
+const { collectDevCss } = require("./utils/collectCss");
 
 async function createServer() {
   const app = express();
@@ -57,9 +58,15 @@ async function createServer() {
         ));
       }
 
-      const { html, head, status, lang } = await render(url, config.SITE_URL);
+      const { html, head, preload, status, lang, modules } = await render(
+        url,
+        config.SITE_URL
+      );
+      const cssHead = vite ? await collectDevCss(vite, modules) : "";
       const page = template
         .replace(/<html lang="[^"]*">/, `<html lang="${lang || "bg"}">`)
+        .replace("<!--app-preload-->", preload || "")
+        .replace("<!--app-css-->", cssHead)
         .replace("<!--app-head-->", head)
         .replace("<!--app-html-->", html);
 
@@ -77,9 +84,11 @@ async function createServer() {
 
   app.use(globalErrorHandler);
 
-  server.listen(config.PORT, () => {
+  server.listen(config.PORT, "0.0.0.0", () => {
     console.info("Server is running.");
-    console.info(`Open app on: \x1b[35mhttp://localhost:${config.PORT}\x1b[0m`);
+    if (!config.isProd) {
+      console.info(`Open app on: \x1b[35mhttp://localhost:${config.PORT}\x1b[0m`);
+    }
   });
 }
 

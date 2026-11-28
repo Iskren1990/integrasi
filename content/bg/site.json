@@ -15,9 +15,6 @@
     "notFoundTitle": "Страницата не е намерена",
     "notFoundBody": "Няма такава страница.",
     "backHome": "Към началото",
-    "emptyCategory": "Списъкът с контрагенти в тази категория е празен. Тук ще се показват организации след като Integrasi попълни каталога.",
-    "backToContractors": "Обратно към контрагенти",
-    "categories": "Категории",
     "address": "Адрес",
     "contacts": "Контакти",
     "followUs": "Следвай ни",
@@ -52,7 +49,6 @@
       ]
     },
     { "label": "Стандарти", "page": "standards" },
-    { "label": "Контрагенти", "page": "contractors" },
     { "label": "Контакти", "page": "contact" }
   ],
   "footerLinks": [
@@ -82,31 +78,5 @@
     },
     "phonesLabel": "Телефони:",
     "emailLabel": "Имейл:"
-  },
-  "contractorIntro": {
-    "h1": "Контрагенти",
-    "title": "Контрагенти",
-    "description": "Каталог с доверени партньори по отрасли.",
-    "lead": "Integrasi събира информация за утвърдени компании от различни отрасли. Организациите в този списък са примерен каталог — имената ще бъдат заменени.",
-    "points": [
-      "Гарантиране на предоставените услуги",
-      "Опит в извършваните дейности",
-      "Конкурентна цена",
-      "Гъвкавост при договаряне",
-      "Индивидуален подход"
-    ],
-    "closing": "Целта е общност от доверени контрагенти, които клиентите могат да открият по категория."
-  },
-  "contractorCategories": [
-    { "slug": "hoteli-i-restoranti", "label": "Хотели и ресторанти" },
-    { "slug": "prerabotvashta-promishlenost", "label": "Преработваща промишленост" },
-    { "slug": "stroitelstvo-i-remontni-deynosti", "label": "Строителство и ремонтни дейности" },
-    { "slug": "el-uslugi-remont-i-obzavezhdane", "label": "Ел. услуги, ремонт и обзавеждане" },
-    { "slug": "targovia-na-edno-i-drebno", "label": "Търговия на едро и дребно" },
-    { "slug": "avtomobilni-uslugi-i-transport", "label": "Автомобилни услуги и транспорт" },
-    { "slug": "informacionni-tehnologii", "label": "Информационни технологии" },
-    { "slug": "izdatelska-i-pechatna-deynost", "label": "Издателска и печатна дейност" },
-    { "slug": "hranitelna-promishlenost", "label": "Хранителна промишленост" },
-    { "slug": "drugi-deynosti", "label": "Други дейности" }
-  ]
+  }
 }

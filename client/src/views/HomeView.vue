@@ -3,7 +3,15 @@
     <h1 class="visually-hidden">{{ site.home.title }}</h1>
     <section class="hero">
       <div class="hero-stage">
-        <img :src="site.assets.hero" alt="" class="hero-art" />
+        <img
+          :src="site.assets.hero"
+          alt=""
+          class="hero-art"
+          width="1024"
+          height="791"
+          fetchpriority="high"
+          decoding="async"
+        />
       </div>
       <div class="hero-actions">
         <router-link class="cta" :to="localePath('contact')">{{ site.home.quoteButton }}</router-link>

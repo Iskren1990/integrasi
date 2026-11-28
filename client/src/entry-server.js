@@ -1,6 +1,6 @@
 import { renderToString } from "vue/server-renderer";
 import { createApp } from "./main";
-import { resolveSeo, buildHead } from "./config/seo";
+import { resolveSeo, buildHead, buildPreload } from "./config/seo";
 
 export async function render(url, siteUrl) {
   const { app, router } = createApp();
@@ -12,6 +12,14 @@ export async function render(url, siteUrl) {
   const route = router.currentRoute.value;
   const seo = resolveSeo(route, siteUrl);
   const head = buildHead(seo);
+  const preload = buildPreload(seo);
 
-  return { html, head, status: seo.status, lang: seo.lang };
+  return {
+    html,
+    head,
+    preload,
+    status: seo.status,
+    lang: seo.lang,
+    modules: ctx.modules,
+  };
 }

@@ -2,10 +2,13 @@
   "name": "integrasi",
   "private": true,
   "description": "integrasi marketing site — Express + Vue 3",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "npm run dev --prefix server",
-    "build": "npm run build --prefix client",
+    "build": "npm install --prefix client --include=dev && npm run build --prefix client",
     "start": "npm start --prefix server",
-    "postinstall": "npm install --prefix server && npm install --prefix client"
+    "postinstall": "npm install --prefix server && npm install --prefix client --include=dev"
   }
 }

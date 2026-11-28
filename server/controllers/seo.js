@@ -27,10 +27,9 @@ function localizedPath(routes, pageKey, locale, params = {}) {
 }
 
 function allLocalizedUrls(data) {
-  const { localeConfig, routes, sites } = data;
-  const defaultLocale = localeConfig.defaultLocale;
+  const { localeConfig, routes } = data;
   const urls = [];
-  const pageKeys = Object.keys(routes).filter((key) => key !== "contractor-category");
+  const pageKeys = Object.keys(routes);
 
   pageKeys.forEach((pageKey) => {
     localeConfig.locales.forEach((loc) => {
@@ -43,25 +42,12 @@ function allLocalizedUrls(data) {
     });
   });
 
-  const cats = sites[defaultLocale].contractorCategories || [];
-  cats.forEach((cat) => {
-    localeConfig.locales.forEach((loc) => {
-      urls.push({
-        pageKey: "contractor-category",
-        locale: loc.code,
-        path: localizedPath(routes, "contractor-category", loc.code, { slug: cat.slug }),
-        params: { slug: cat.slug },
-      });
-    });
-  });
-
   return urls;
 }
 
 function priorityFor(pageKey, locale, defaultLocale) {
   if (pageKey === "home") return locale === defaultLocale ? "1.0" : "0.9";
   if (pageKey === "contact" || pageKey === "about") return "0.9";
-  if (pageKey === "contractor-category") return "0.5";
   if (pageKey === "privacy") return "0.3";
   return "0.7";
 }
