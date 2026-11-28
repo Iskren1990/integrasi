@@ -294,13 +294,6 @@ main {
   }
 }
 
-.logo-mark,
-.logo-fallback {
-  height: 56px;
-  width: auto;
-  display: block;
-}
-
 .nav-toggle {
   display: none;
   width: 44px;
@@ -510,20 +503,6 @@ main {
   height: auto;
   display: block;
   object-fit: contain;
-}
-
-.hero-pointer {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-.hero-fallback {
-  width: 100%;
-  aspect-ratio: 1024 / 791;
-  background: transparent;
 }
 
 .hero-actions {
@@ -859,12 +838,6 @@ main {
     max-width: calc(100% - 130px);
   }
 
-  .logo-fallback,
-  .logo-mark {
-    height: 40px;
-    max-width: 100%;
-  }
-
   .logo-word {
     font-size: 15px;
     letter-spacing: 0.1em;
@@ -916,8 +889,7 @@ main {
 
 img,
 svg,
-.hero-art,
-.hero-fallback {
+.hero-art {
   color-scheme: light;
 }
 
@@ -940,8 +912,7 @@ svg,
   }
 
   .hero,
-  .hero-stage,
-  .hero-fallback {
+  .hero-stage {
     background: transparent !important;
     background-color: transparent !important;
   }
