@@ -1,0 +1,15 @@
+---
+description: integrasi site baseline — Express + Vue, sgc.bg layout, replaceable content
+alwaysApply: true
+---
+
+# integrasi
+
+Rebuild the sgc.bg **layout and page structure** as a base, then swap branding. Stack is Express + Vue 3 (JavaScript) + Vite. Site must be responsive and SEO-ready (SSR, real meta tags).
+
+- Keep logo, copy, and images in `content/` (`bg/` + `en/` + shared) and `client/public/local-brand/`. Do not hardcode long text in views.
+- Languages: Bulgarian default (no URL prefix), English under `/en`, with `hreflang` and a header switcher.
+- Do not copy sgc.bg logos, photos, or verbatim body copy into the repo.
+- Match the reference IA: home, about, certification (+2), consultation (+6), standards, contractors, contact, privacy, news.
+- Baseline look: white page, uppercase nav, blue CTAs `#367BC8`, green about accent, dark footer, serif inner H1s.
+- Layout: `server/` like Torrentee_API; `client/` Vue 3 official folders. Full briefing: `AGENTS.md`.
